@@ -49,3 +49,22 @@ A curated list of the best chess tools, websites and resources on the internet �
 ## Contributing
 
 Contributions are welcome! Fork this repository, add your entry in the right section using the same format, and open a pull request.
+
+
+---
+
+## About the maintainer
+
+This list is maintained by the author of [Chess Next Move](https://chessnewmove.com/), a free chess move calculator. More of my chess writing and notes:
+
+- [The 3-Second Rule That Stopped My Worst Chess Blunders](https://chessstrategynotes1.wordpress.com/2026/10/20/the-3-second-rule-that-stopped-my-worst-chess-blunders/)
+- [How a Chess Engine Actually Picks a Move, in Plain English](https://chessnotes.hashnode.dev/how-a-chess-engine-actually-picks-a-move-in-plain-english)
+- [What 200 Blitz Games Taught Me About the First 10 Moves](https://telegra.ph/What-200-Blitz-Games-Taught-Me-About-the-First-10-Moves-10-20)
+- [Thinking in Trees — What Chess Taught Me About Making Better Decisions](https://dev.to/chessnextmove/thinking-in-trees-what-chess-taught-me-about-making-better-decisions-3lkp)
+- [My chess game analysis notes](https://sites.google.com/view/chessgameanalysis/home)
+- [Chess Notes — my Bear Blog](https://chessnotes.bearblog.dev/)
+- [My chess writing on Substack](https://eiccc.substack.com/)
+- [Chess Move Mastery](https://eiccc605.wixsite.com/chess-move-mastery)
+- [Chess Next Move on Strikingly](https://chessnextmove.mystrikingly.com/)
+- [Chess Next Move on GitHub Pages](https://chessnextmove.github.io/)
+- [My Chess Training Log](https://equinox-hibiscus-5af.notion.site/My-Chess-Training-Log-What-Actually-Improved-My-Game-40244cf89c87800daa6cc43f15046bed)
