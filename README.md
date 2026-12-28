@@ -16,6 +16,7 @@ A curated list of the best chess tools, websites and resources on the internet â
 - [Lichess](https://lichess.org) - Free and open-source internet chess server with puzzles, analysis and tournaments.
 - [Chess.com](https://www.chess.com) - The largest chess community in the world; play, learn and watch.
 - [FICS (Free Internet Chess Server)](https://www.freechess.org) - One of the oldest internet chess servers, completely free.
+- [Paper Generals](https://papergenerals.com) - Free, ad-free, open-source hand-drawn browser board for Chess, Xiangqi, and Shogi with instant AI play, daily puzzles, and beginner lessons (no sign-up required).
 
 ## Analysis & Move Calculators
 
