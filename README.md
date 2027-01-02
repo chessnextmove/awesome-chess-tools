@@ -34,6 +34,7 @@ A curated list of the best chess tools, websites and resources on the internet â
 - [Chessable](https://www.chessable.com) - Courses that use science-backed spaced repetition to boost retention.
 - [OpeningTrainer](https://openingtrainer.com) - Train openings by playing simulated games against the Lichess database.
 - [EndgameTrainer](https://endgametrainer.com) - 6000+ high-quality theoretical endgame positions.
+- [8th Rank](https://8thrank.app) - Turn mistakes from your games against the computer into puzzles for spaced practice offline.
 
 ## Learning Resources
 
